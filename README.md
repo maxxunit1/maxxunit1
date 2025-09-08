@@ -1,4 +1,4 @@
-# 👋 Hi, I'm MaxxUnit  
+# 👋 Hi, I'm Max
 
 🚀 Web3 researcher & builder exploring blockchains, smart contracts, and new protocols.  
 🔍 Passionate about on-chain data analysis and building automation tools for crypto.  
