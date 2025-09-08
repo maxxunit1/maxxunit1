@@ -1,50 +1,48 @@
-# 👋 Hi, I'm Max
+# 👋 Hi, I'm MaxxUnit
 
-🚀 Web3 researcher & builder exploring blockchains, smart contracts, and new protocols.  
-🔍 Passionate about on-chain data analysis and building automation tools for crypto.  
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Web3+Researcher+%26+Builder;On-chain+Data+Explorer;Automation+%26+Crypto+Tools)](https://git.io/typing-svg)
 
----
-
-## 📌 Focus Areas
-- 🧩 Web3 scripts & automation  
-- 📊 On-chain analytics & dashboards  
-- 🛠️ Experiments with protocols & tokenomics  
+💡 Web3 researcher & builder, focused on smart contracts, data analytics, and protocol design.  
+🔭 Currently working on automation tools for crypto & DeFi.  
+🌱 Exploring tokenomics & blockchain experiments.  
 
 ---
 
-## 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=javascript&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFDB1C?style=for-the-badge&logo=hardhat&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Metamask](https://img.shields.io/badge/Metamask-E2761B?style=for-the-badge&logo=metamask&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### 🔥 Focus Areas
+- Web3 scripts & automation  
+- On-chain analytics & dashboards  
+- Protocol experiments & tokenomics  
 
 ---
 
-## 🚀 Projects
-*(Coming soon... stay tuned!)*  
+### 🛠 Tech Stack
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat)
+![Solidity](https://img.shields.io/badge/-Solidity-363636?logo=solidity&logoColor=white&style=flat)
+![Web3.js](https://img.shields.io/badge/-Web3.js-F16822?logo=javascript&logoColor=white&style=flat)
+![Hardhat](https://img.shields.io/badge/-Hardhat-FCC624?logo=hardhat&logoColor=black&style=flat)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat)
+![Ethereum](https://img.shields.io/badge/-Ethereum-3C3C3D?logo=ethereum&logoColor=white&style=flat)
+![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat)
 
 ---
 
-## ⚡ GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maxxunit1&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=maxxunit1&layout=compact&theme=radical)  
+### 📂 Projects
+🚧 Work in progress... Stay tuned! 🚀
 
 ---
 
-## 🔥 Streak Stats
-![GitHub Streak](https://streak-stats.demolab.com?user=maxxunit1&theme=radical&hide_border=false)  
+### 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maxxunit1&show_icons=true&theme=tokyonight&hide_border=true) 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maxxunit1&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-## 📈 Activity Graph
-[![MaxxUnit's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=maxxunit1&theme=radical)](https://github.com/ashutosh00710/github-readme-activity-graph)
+### 🔥 Streak Stats
+![GitHub Streak](https://streak-stats.demolab.com?user=maxxunit1&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🌐 Connect with me
-- GitHub: [maxxunit1](https://github.com/maxxunit1)  
-- X (Twitter): [@2maxdmn4](https://x.com/2maxdmn4)  
+### 🌐 Connect with me
+[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?&style=flat&logo=github&logoColor=white)](https://github.com/maxxunit1)
+[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?&style=flat&logo=twitter&logoColor=white)](https://x.com/2maxdmn4)
+![Discord](https://img.shields.io/badge/Discord-maxxunit-5865F2?style=flat&logo=discord&logoColor=white)
