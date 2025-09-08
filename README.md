@@ -1,4 +1,4 @@
-# 👋 Hi, I'm MaxxUnit
+# 👋 Hi, I'm Max
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Web3+Researcher+%26+Builder;On-chain+Data+Explorer;Automation+%26+Crypto+Tools)](https://git.io/typing-svg)
 
